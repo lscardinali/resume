@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lucas Salton Cardinali — Cover Letter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;600&family=JetBrains+Mono:wght@300;400&family=DM+Sans:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg3: #eef0f3;
+    --border: rgba(0,0,0,0.08);
+    --accent: #007AFF;
+    --accent2: #5AC8FA;
+    --text: #0d0d0f;
+    --text-dim: rgba(13,13,15,0.35);
+    --text-mid: rgba(13,13,15,0.6);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  @page { size: A4; margin: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Sora', sans-serif;
+    font-weight: 300;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: radial-gradient(circle, rgba(0,122,255,0.07) 1px, transparent 1px);
+    background-size: 28px 28px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .page {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 64px 56px;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 48px;
+    align-items: end;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 52px;
+  }
+
+  .name-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    font-weight: 300;
+    letter-spacing: 0.25em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+
+  h1 {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 200;
+    font-size: 52px;
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    color: var(--text);
+  }
+
+  h1 em {
+    font-style: normal;
+    font-weight: 400;
+    color: var(--accent);
+  }
+
+  .doc-type {
+    margin-top: 14px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    font-weight: 300;
+    letter-spacing: 0.12em;
+    color: var(--text-mid);
+    text-transform: uppercase;
+  }
+
+  .contact-block {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    align-items: flex-end;
+  }
+
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    justify-content: flex-end;
+  }
+
+  .contact-item svg {
+    width: 12px;
+    height: 12px;
+    stroke: var(--accent);
+    flex-shrink: 0;
+    opacity: 0.75;
+  }
+
+  .contact-block a,
+  .contact-block span {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    font-weight: 300;
+    color: var(--text-mid);
+    text-decoration: none;
+    letter-spacing: 0.04em;
+    transition: color 0.2s;
+  }
+
+  .contact-block a:hover { color: var(--accent); }
+
+  .contact-sep {
+    width: 24px;
+    height: 1px;
+    background: var(--accent);
+    opacity: 0.3;
+    margin-left: auto;
+    margin-top: 2px;
+    margin-bottom: 2px;
+  }
+
+  /* ── BODY ── */
+  .letter-date {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    font-weight: 300;
+    letter-spacing: 0.15em;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    margin-bottom: 40px;
+  }
+
+  .letter-body {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .letter-body p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--text-mid);
+    font-weight: 300;
+  }
+
+  .letter-body p strong {
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  .letter-body p em {
+    font-style: normal;
+    color: var(--accent);
+    font-weight: 400;
+  }
+
+  .letter-body p.opening {
+    font-size: 15px;
+    color: var(--text);
+    font-weight: 300;
+    border-left: 2px solid rgba(0,122,255,0.2);
+    padding-left: 20px;
+    line-height: 1.85;
+  }
+
+  /* ── SIGN OFF ── */
+  .signoff {
+    margin-top: 44px;
+    padding-top: 32px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .signoff-left p {
+    font-size: 13.5px;
+    line-height: 1.9;
+    color: var(--text-mid);
+    font-weight: 300;
+    margin-bottom: 16px;
+  }
+
+  .signoff-name {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 22px;
+    font-weight: 300;
+    letter-spacing: -0.02em;
+    color: var(--text);
+  }
+
+  .signoff-name em {
+    font-style: normal;
+    font-weight: 400;
+    color: var(--accent);
+  }
+
+  .signoff-title {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9.5px;
+    font-weight: 300;
+    letter-spacing: 0.12em;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+
+  .signoff-stamp {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    font-weight: 300;
+    color: var(--text-dim);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-align: right;
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeSlideUp {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .header        { animation: fadeSlideUp 0.6s 0.0s ease both; }
+  .letter-date   { animation: fadeSlideUp 0.6s 0.1s ease both; }
+  .letter-body   { animation: fadeSlideUp 0.6s 0.2s ease both; }
+  .signoff       { animation: fadeSlideUp 0.6s 0.3s ease both; }
+
+  /* ── PRINT ── */
+  @media print {
+    body::before { display: none; }
+    body { background: #ffffff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page { padding: 40px 48px; }
+    * { animation: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="name-block">
+      <div class="name-label">// cover letter</div>
+      <h1>Lucas <em>Salton</em><br>Cardinali</h1>
+      <div class="doc-type">Senior Mobile Engineer · Lead / Staff</div>
+    </div>
+    <div class="contact-block">
+      <div class="contact-item">
+        <span>Porto, Portugal</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+      </div>
+      <div class="contact-sep"></div>
+      <div class="contact-item">
+        <a href="tel:+351926992142">+351 926 992 142</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.1-1.1a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      </div>
+      <div class="contact-item">
+        <a href="mailto:lucascardinali92@gmail.com">lucascardinali92@gmail.com</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+      </div>
+      <div class="contact-sep"></div>
+      <div class="contact-item">
+        <a href="https://github.com/lscardinali">github.com/lscardinali</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+      </div>
+      <div class="contact-item">
+        <a href="https://linkedin.com/in/lucascardinali">linkedin.com/in/lucascardinali</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- DATE -->
+  <div class="letter-date">March 2026</div>
+
+  <!-- BODY -->
+  <div class="letter-body">
+
+    <p class="opening">
+      I'm a mobile engineer with <strong>11 years of experience</strong> building apps that people rely on every day — from the largest bank in Latin America to a global luxury fashion platform. I care deeply about the craft, the team around me, and the product I'm helping to ship.
+    </p>
+
+    <p>
+      My career has been defined by a refusal to stay in one lane. I started as a native <em>iOS developer</em>, grew into platform and infrastructure work at <em>Farfetch</em> — where I rebuilt CI/CD pipelines across 40+ pipelines and led GenAI integration initiatives — and then took on a team lead role at <em>Critical Techworks</em>, steering the ground-up Flutter rebuild of BMW's Alphabet rental platform. Today at <em>Sword Health</em>, I'm focused on the stability and scalability of the core app infrastructure for a product that genuinely improves people's lives.
+    </p>
+
+    <p>
+      Cross-platform is something I've been building toward intentionally, not out of necessity. I've worked professionally with <strong>Native iOS, Flutter, and React Native</strong> across production codebases, and I understand the tradeoffs at the architecture level — not just the syntax. When I join a team, I can contribute meaningfully across the mobile stack from day one, and I can help others grow alongside me.
+    </p>
+
+    <p>
+      What I'm looking for in my next role is a team that cares about quality and moves with purpose — one where I can contribute both hands-on engineering and the kind of technical leadership that comes from having seen what works and what doesn't across a decade of building. I'm equally comfortable being the person who reviews architecture decisions and the one who fixes the flaky test at 9am.
+    </p>
+
+    <p>
+      I'm based in <strong>Porto</strong> and open to remote or hybrid opportunities. I'd genuinely love to learn more about what you're building and talk about how I might fit in.
+    </p>
+
+  </div>
+
+  <!-- SIGN OFF -->
+  <div class="signoff">
+    <div class="signoff-left">
+      <p>Warm regards,</p>
+      <div class="signoff-name">Lucas <em>Salton</em> Cardinali</div>
+      <div class="signoff-title">Senior Mobile Engineer · Porto, Portugal</div>
+    </div>
+    <div class="signoff-stamp">March 2026<br>Porto, Portugal</div>
+  </div>
+
+</div>
+</body>
+</html>
